@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nhà Thuốc Long Châu - Hệ thống bán thuốc</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container">
+        <h1>Nhà thuốc Long Châu</h1>
+        <p>Giải pháp quản lý bán thuốc & chăm sóc khách hàng tại quầy</p>
+      </div>
+    </header>
+
+    <main class="container layout">
+      <section class="card search-card">
+        <h2>Tìm kiếm sản phẩm</h2>
+        <input id="searchInput" type="text" placeholder="Nhập tên thuốc, hoạt chất..." />
+        <div class="filters">
+          <label>
+            Danh mục
+            <select id="categoryFilter">
+              <option value="all">Tất cả</option>
+              <option value="Thuốc kê đơn">Thuốc kê đơn</option>
+              <option value="Không kê đơn">Không kê đơn</option>
+              <option value="Vitamin">Vitamin</option>
+              <option value="Thiết bị y tế">Thiết bị y tế</option>
+            </select>
+          </label>
+          <label>
+            Đơn thuốc
+            <select id="prescriptionFilter">
+              <option value="all">Tất cả</option>
+              <option value="yes">Cần đơn</option>
+              <option value="no">Không cần đơn</option>
+            </select>
+          </label>
+        </div>
+      </section>
+
+      <section class="card product-card">
+        <div class="section-title">
+          <h2>Danh mục thuốc</h2>
+          <span id="productCount"></span>
+        </div>
+        <div id="productList" class="product-grid"></div>
+      </section>
+
+      <aside class="card cart-card">
+        <h2>Giỏ bán hàng</h2>
+        <div id="cartList" class="cart-list"></div>
+        <div class="summary">
+          <p><strong>Tạm tính:</strong> <span id="subtotal">0 ₫</span></p>
+          <p><strong>VAT (5%):</strong> <span id="vat">0 ₫</span></p>
+          <p class="total"><strong>Tổng thanh toán:</strong> <span id="total">0 ₫</span></p>
+        </div>
+        <div class="customer-box">
+          <h3>Thông tin khách hàng</h3>
+          <input id="customerName" type="text" placeholder="Họ tên khách hàng" />
+          <input id="customerPhone" type="tel" placeholder="Số điện thoại" />
+          <button id="checkoutBtn">Hoàn tất đơn hàng</button>
+        </div>
+        <p id="checkoutMessage" class="message"></p>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© 2026 Mô hình quản lý bán thuốc tại quầy - nhà thuốc Long Châu (demo).</p>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
